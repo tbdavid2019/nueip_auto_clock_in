@@ -22,7 +22,11 @@
     "sass-loader": "^11.0.1"
   },
   "overrides": {
-    "minimatch": "11.0.1",
+    "minimatch": "11.0.10",
+    "cross-spawn": "7.1.1",
+    "html-minifier-terser": {
+      "terser": "4.8.2"
+    },
     "webpack-dev-middleware": "7.4.6",
     "webpack-dev-server": "5.2.6",
     "uuid": "11.1.1"
