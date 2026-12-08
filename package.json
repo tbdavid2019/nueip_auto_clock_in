@@ -24,6 +24,8 @@
   "overrides": {
     "minimatch": "11.0.10",
     "cross-spawn": "7.1.1",
+    "terser": "5.51.3",
+    "websocket-driver": "0.8.0",
     "html-minifier-terser": {
       "terser": "4.8.2"
     },
