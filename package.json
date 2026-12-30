@@ -22,19 +22,18 @@
     "sass-loader": "^11.0.1"
   },
   "overrides": {
-    "minimatch": "11.0.10",
+    "minimatch": "^11.0.25",
     "cross-spawn": "7.1.1",
     "terser": "5.51.3",
     "websocket-driver": "0.8.0",
-    "html-minifier-terser": {
-      "terser": "4.8.2"
-    },
     "webpack-dev-middleware": "7.4.6",
     "webpack-dev-server": "5.2.6",
     "uuid": "11.1.1",
     "css-what": "8.1.0",
     "domutils": "4.1.2",
     "ws": "^8.23.0",
-    "elliptic": "npm:@soatok/elliptic-to-noble@9999.0.0"
+    "elliptic": "npm:@soatok/elliptic-to-noble@9999.0.0",
+    "postcss-selector-parser": "6.1.6",
+    "html-loader": "npm:raw-loader@^4.0.2"
   }
 }
